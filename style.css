@@ -1,0 +1,128 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+
+}
+
+:root {}
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#4CAF50, #F57C00);
+  background-clip: content-box; 
+  border: 2px solid transparent; 
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2D5A27;
+  background-clip: content-box;
+}
+navbar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: 60px;
+    background-color: rgb(255, 255, 170, 0.18);
+    backdrop-filter: blur(2px);
+}
+
+navbar .logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+navbar .logo .cannabis{
+width: 30px;
+}
+navbar .logo p {
+    font-size: 40px;
+    font-weight: 600;
+    color: #fff;
+    font-family: "Caveat", cursive;
+}
+
+navbar .links {
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+navbar .links a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    padding: 10px;
+}
+
+navbar .links a:hover {
+    color: white;
+    background-color: #6fb51d;
+    border-radius: 10px;
+}
+navbar .icon{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.Home-page {
+    position: relative;
+    background-image: url('imges/Home.jpeg');
+    width: 100%;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    top: -60px;
+}
+
+.Home-page .text-page {
+    position: absolute;
+    margin: 200px 70px;
+}
+
+.Home-page .text-page h1 {
+    color: #ff8000;
+    font-size: 80px;
+    margin: 20px 0;
+    text-shadow: 2px 2px 5px #ff8000;
+}
+
+.Home-page .text-page h2 {
+    font-size: 30px;
+    color: #fffbf2;
+}
+
+.Home-page .text-page h3 {
+    color: #fffbf2;
+}
+
+.Home-page .text-page button {
+    padding: 10px;
+    width: 150px;
+    border-radius: 50px;
+    border: none;
+    background-color: #ff8000;
+    color: #fffbf2;
+    margin: 30px 0px;
+}
+
+.Home-page .text-page button:hover {
+    cursor: pointer;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(255, 140, 0, 0.6);
+}
